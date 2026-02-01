@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Makondo's Project | Mathematics Online Tutoring</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(135deg, #0b1f3a, #123c6a);
+      color: #ffffff;
+    }
+    header {
+      padding: 2rem;
+      text-align: center;
+      background: rgba(0,0,0,0.25);
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+      letter-spacing: 1px;
+    }
+    header p {
+      margin-top: 0.5rem;
+      font-size: 1.2rem;
+      opacity: 0.9;
+    }
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 2rem;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+    }
+    .card {
+      background: rgba(255,255,255,0.08);
+      border-radius: 16px;
+      padding: 1.5rem 2rem;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+    }
+    .card h2 {
+      margin-top: 0;
+      color: #ffd166;
+    }
+    .hero-img {
+      width: 100%;
+      border-radius: 16px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.35);
+    }
+    ul {
+      padding-left: 1.2rem;
+    }
+    li {
+      margin-bottom: 0.5rem;
+    }
+    .cta {
+      text-align: center;
+      margin: 3rem 0 1rem;
+    }
+    .cta a {
+      background: #e63946;
+      color: #ffffff;
+      padding: 0.9rem 1.8rem;
+      text-decoration: none;
+      border-radius: 30px;
+      font-weight: bold;
+      transition: background 0.3s ease;
+    }
+    .cta a:hover {
+      background: #ff4d5a;
+    }
+    footer {
+      background: rgba(0,0,0,0.35);
+      padding: 1.5rem;
+      text-align: center;
+      font-size: 0.9rem;
+      opacity: 0.9;
+    }
+    @media (max-width: 900px) {
+      .container {
+        grid-template-columns: 1fr;
+      }
+    }
+    .whatsapp-btn {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #25D366;
+      color: #ffffff;
+      border-radius: 50px;
+      padding: 0.8rem 1.2rem;
+      font-weight: bold;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.35);
+      z-index: 1000;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .whatsapp-btn:hover {
+      transform: scale(1.05);
+      box-shadow: 0 12px 28px rgba(0,0,0,0.45);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Makondo's Project</h1>
+    <p>Mathematics Online Tutoring (Grade 10 – 12)</p>
+  </header>
+
+  <section class="container">
+    <div>
+      <img src="Makondo_tutor.png" alt="Makondo Mathematics Tutor" class="hero-img" />
+    </div>
+
+    <div class="card">
+      <h2>About Your Tutor</h2>
+      <p><strong>Hlulani Makondo</strong> is a passionate mathematics tutor dedicated to helping learners excel in Grade 10–12 Mathematics.</p>
+      <ul>
+        <li><strong>Academic Excellence:</strong> Achieved a distinction in Grade 12 Mathematics.</li>
+        <li><strong>Passion for Teaching:</strong> Focused on building confidence and problem‑solving skills.</li>
+        <li><strong>Experience:</strong> Adaptable teaching methods for different learning styles.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Services Offered</h2>
+      <ul>
+        <li>Online Mathematics Tutoring (Grade 10–12)</li>
+        <li>Exam & Test Preparation</li>
+        <li>Homework Support</li>
+        <li>One‑on‑One or Group Sessions</li>
+        <li>Contact sessions available upon request</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Payment Details</h2>
+      <p>Please use one of the following bank accounts for payments:</p>
+      <p><strong>Capitec Bank</strong><br />
+        Account Number: <strong>1574850383</strong><br />
+        Account Holder: <strong>Mr HW Makondo</strong>
+      </p>
+      <p><strong>Standard Bank</strong><br />
+        Account Number: <strong>1021 812 021 2</strong><br />
+        Account Holder: <strong>Mr HW Makondo</strong>
+      </p>
+    </div>
+  </section>
+
+  <div class="cta">
+    <a href="mailto:makondoprojects@gmail.com">Register Now</a>
+  </div>
+
+  <footer>
+    <p>Contact Us: makondoprojects@gmail.com | +276 0776 4056 | +276 7782 0699</p>
+    <p>&copy; 2026 Makondo's Project. All rights reserved.</p>
+  </footer>
+
+  <a class="whatsapp-btn" href="https://wa.me/27607764056" target="_blank">
+    💬 WhatsApp
+  </a>
+
+</body>
+</html>
